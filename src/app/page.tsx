@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { projects } from '@/data/projects';
 import { awards } from '@/data/studio';
 
@@ -11,9 +10,12 @@ export default function Home() {
       {/* Hero */}
       <div className="relative h-[100dvh] flex items-center justify-center bg-[#0A0A0A]">
         <div className="absolute inset-0">
-          <img 
-            src="/images/projects/hero-main.jpg" 
-            alt="House at Lake Lucerne" 
+          <video 
+            src="/images/projects/hero.mp4" 
+            autoPlay 
+            loop 
+            muted 
+            playsInline 
             className="object-cover w-full h-full opacity-90" 
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
