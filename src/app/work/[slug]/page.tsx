@@ -15,28 +15,28 @@ export default async function ProjectDetail({ params }: Props) {
   }
 
   return (
-    <div className="pt-20">
+    <div className="pt-16 sm:pt-20">
       {/* Header */}
-      <div className="max-w-7xl mx-auto px-8 pt-16 pb-8 border-b border-[#262626]">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 pt-12 sm:pt-16 pb-6 sm:pb-8 border-b border-[#262626]">
         <Link href="/work" className="text-xs tracking-[3px] text-[#737373] hover:text-white">← BACK TO WORK</Link>
-        
+       
         <div className="mt-6 flex flex-col md:flex-row md:items-end md:justify-between gap-y-4">
           <div>
-            <div className="font-serif text-[72px] tracking-[-4px] leading-none">{project.title}</div>
-            <div className="text-[#737373] mt-3 text-xl">{project.location} — {project.year}</div>
+            <div className="font-serif text-3xl sm:text-4xl md:text-[72px] tracking-[-2px] sm:tracking-[-3px] md:tracking-[-4px] leading-none">{project.title}</div>
+            <div className="text-[#737373] mt-3 text-base sm:text-xl">{project.location} — {project.year}</div>
           </div>
           <div className="text-right">
-            <div className="font-mono text-4xl tracking-tighter">{project.scale}</div>
+            <div className="font-mono text-2xl sm:text-3xl md:text-4xl tracking-tighter">{project.scale}</div>
             <div className="text-xs tracking-[2px] text-[#737373]">{project.category}</div>
           </div>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-8 grid md:grid-cols-12 gap-x-8 pt-12">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 grid md:grid-cols-12 gap-x-8 pt-10 sm:pt-12">
         {/* Specs Sidebar */}
         <div className="md:col-span-4 md:sticky md:top-24 self-start mb-16">
           <div className="uppercase tracking-[3px] text-xs text-[#737373] mb-4">PROJECT SPECIFICATIONS</div>
-          
+        
           <div className="space-y-8 text-sm">
             <div>
               <div className="text-[#737373]">Client</div>
@@ -64,16 +64,16 @@ export default async function ProjectDetail({ params }: Props) {
         {/* Main Content */}
         <div className="md:col-span-8">
           <div className="max-w-2xl">
-            <div className="font-serif text-4xl tracking-tight leading-tight mb-10">
+            <div className="font-serif text-xl sm:text-2xl md:text-4xl tracking-tight leading-tight mb-8 sm:mb-10">
               {project.description}
             </div>
-            <div className="text-[#F4F4F3] text-lg leading-relaxed tracking-[-0.2px]">
+            <div className="text-[#F4F4F3] text-base sm:text-lg leading-relaxed tracking-[-0.2px]">
               {project.narrative}
             </div>
           </div>
 
           {/* Gallery */}
-          <div className="mt-16 space-y-4">
+          <div className="mt-12 sm:mt-16 space-y-4">
             {project.images.gallery.map((img, index) => (
               <div key={index} className="overflow-hidden">
                 <img 

@@ -2,8 +2,8 @@ import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0A0A0A] border-t border-[#262626] pt-16 pb-8">
-      <div className="max-w-7xl mx-auto px-8 grid md:grid-cols-4 gap-y-12 text-sm">
+    <footer className="bg-[#0A0A0A] border-t border-[#262626] pt-14 sm:pt-16 pb-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 grid md:grid-cols-4 gap-y-12 text-sm">
         {/* Zurich */}
         <div>
           <div className="uppercase tracking-[2px] text-[#737373] mb-3">Zurich</div>

@@ -22,8 +22,15 @@ h1, h2, h3, .serif {
 
 /* Luxury minimalism utilities */
 .section-padding {
-  padding-top: 6rem;
-  padding-bottom: 6rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -64,9 +71,31 @@ h1, h2, h3, .serif {
   animation: fadeIn 200ms ease-out forwards;
 }
 
+@keyframes heroOverlayIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.hero-overlay {
+  opacity: 0;
+  animation: heroOverlayIn 0.8s ease-out forwards;
+  animation-delay: 2s;
+}
+
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+
+@keyframes heroFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-fade-in {
+  opacity: 0;
+  animation: heroFadeIn 0.8s ease-out forwards;
+  animation-delay: 2s;
 }
 
 /* Map styling */
